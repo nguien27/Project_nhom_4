@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-01-11 22:52:06",
+  "dataset": {
+    "train": {
+      "total": 1034,
+      "per_class": {
+        "angular_leaf_spot": 345,
+        "bean_rust": 348,
+        "healthy": 341
+      }
+    },
+    "val": {
+      "total": 133,
+      "per_class": {
+        "angular_leaf_spot": 44,
+        "bean_rust": 45,
+        "healthy": 44
+      }
+    },
+    "total": 1167
+  },
+  "class_names": [
+    "angular_leaf_spot",
+    "bean_rust",
+    "healthy"
+  ],
+  "num_classes": 3
+}

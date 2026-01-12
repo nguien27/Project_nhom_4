@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bean Leaf Disease AI Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>🌱 Bean Leaf Lesions Classification</h2>
+        <ul>
+            <li data-section="theory" class="active">Giới thiệu</li>
+            <li data-section="demo">Chuẩn đoán bệnh</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <div id="section-content"></div>
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+<script>
+function changeImage(el) {
+    document.getElementById("mainImage").src = el.src;
+
+    document.querySelectorAll(".thumb").forEach(t => {
+        t.classList.remove("active");
+    });
+
+    el.classList.add("active");
+}
+</script>
+
+</body>
+</html>

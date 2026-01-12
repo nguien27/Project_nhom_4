@@ -1,0 +1,35 @@
+<section class="section">
+
+    <h1>Phân chuẩn đoán bệnh</h1>
+
+    <div class="demo-panel">
+
+        <!-- ===== CHỌN MODEL ===== -->
+        <label><b>Chọn mô hình AI:</b></label>
+        <select id="modelSelect">
+            <!-- <option value="cnn">CNN + Grad-CAM</option> -->
+            <option value="resnet50">ResNet50 + Score-CAM</option>
+        </select>
+
+        <br><br>
+
+        <!-- ===== UPLOAD ẢNH ===== -->
+        <input type="file" id="fileInput" accept="image/*">
+
+        <br><br>
+
+        <!-- ===== BUTTON ===== -->
+        <button onclick="predict()">🔍 Phân tích ảnh</button>
+
+        <!-- ===== RESULT ===== -->
+        <div id="result"></div>
+    </div>
+
+    <!-- ===== CỘT PHẢI: THÔNG TIN BỆNH ===== -->
+    <div class="result-right" id="diseaseInfo">
+        <p style="opacity:0.6">
+            🔎 Thông tin bệnh sẽ hiển thị tại đây sau khi dự đoán
+        </p>
+    </div>
+
+</section>

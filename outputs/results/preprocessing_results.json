@@ -1,0 +1,56 @@
+{
+  "thoi_gian": "2026-01-12 12:55:43",
+  "kiem_tra_du_lieu": {
+    "tap_train": {
+      "anh_hop_le": 1034,
+      "file_khong_phai_anh": 1,
+      "anh_bi_loi": 0,
+      "so_anh_theo_lop": {
+        "angular_leaf_spot": 345,
+        "bean_rust": 348,
+        "healthy": 341
+      },
+      "tong_so_anh": 1034
+    },
+    "tap_val": {
+      "anh_hop_le": 133,
+      "file_khong_phai_anh": 0,
+      "anh_bi_loi": 0,
+      "so_anh_theo_lop": {
+        "angular_leaf_spot": 44,
+        "bean_rust": 45,
+        "healthy": 44
+      },
+      "tong_so_anh": 133
+    }
+  },
+  "cau_hinh_tien_xu_ly": {
+    "cnn": {
+      "kich_thuoc_anh": [
+        224,
+        224
+      ],
+      "phuong_phap_normalize": "simple"
+    },
+    "mobilenetv2": {
+      "kich_thuoc_anh": [
+        224,
+        224
+      ],
+      "phuong_phap_normalize": "tf"
+    },
+    "resnet50": {
+      "kich_thuoc_anh": [
+        224,
+        224
+      ],
+      "phuong_phap_normalize": "caffe"
+    }
+  },
+  "danh_sach_lop": [
+    "angular_leaf_spot",
+    "bean_rust",
+    "healthy"
+  ],
+  "so_luong_lop": 3
+}

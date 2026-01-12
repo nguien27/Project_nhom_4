@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-01-11 15:04:45",
+  "class_names": [
+    "angular_leaf_spot",
+    "bean_rust",
+    "healthy"
+  ],
+  "models": {
+    "CNN": {
+      "accuracy": 0.9699248120300752,
+      "val_loss": 0.16274775564670563,
+      "precision_macro": 0.9715909090909092,
+      "recall_macro": 0.9696969696969697,
+      "f1_macro": 0.9699068483698466,
+      "precision_weighted": 0.9713345864661654,
+      "recall_weighted": 0.9699248120300752,
+      "f1_weighted": 0.9698905708293505,
+      "roc_auc_macro": 0.989735368667953,
+      "roc_auc_weighted": 0.9897422949611004
+    },
+    "MobileNetV2": {
+      "accuracy": 0.9097744360902256,
+      "val_loss": 0.29652121663093567,
+      "precision_macro": 0.9161308116627266,
+      "recall_macro": 0.9095959595959595,
+      "f1_macro": 0.9087478311162522,
+      "precision_weighted": 0.9155583995449618,
+      "recall_weighted": 0.9097744360902256,
+      "f1_weighted": 0.9085633401027148,
+      "roc_auc_macro": 0.9841164453524004,
+      "roc_auc_weighted": 0.983996636125554
+    },
+    "ResNet50": {
+      "accuracy": 0.9398496240601504,
+      "val_loss": 0.12654361128807068,
+      "precision_macro": 0.943274582560297,
+      "recall_macro": 0.9397306397306396,
+      "f1_macro": 0.9402459242884774,
+      "precision_weighted": 0.9427804204388522,
+      "recall_weighted": 0.9398496240601504,
+      "f1_weighted": 0.9400553054368445,
+      "roc_auc_macro": 0.9954309007679795,
+      "roc_auc_weighted": 0.9954101930003764
+    }
+  }
+}
